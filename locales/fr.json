@@ -8,9 +8,11 @@
     "Je veux juste un dollar."
   ],
   "button": "Donnez-moi un dollar",
-  "minimum": "Minimum <strong>¥5</strong>. Je voulais moins, mais la plateforme a refusé.",
+  "minimum": "Contribution minimale : <strong>¥5</strong> CNY. Je voulais moins, mais la plateforme a refusé.",
   "footer": [
     "PROJET DE MENDICITÉ SUR INTERNET · 2026",
     "OPEN SOURCE · SANS PRESSION"
-  ]
+  ],
+  "source": "CODE SOURCE",
+  "language": "LANGUE"
 }

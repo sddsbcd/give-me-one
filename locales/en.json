@@ -8,9 +8,11 @@
     "I just want one dollar."
   ],
   "button": "Give Me One",
-  "minimum": "Minimum <strong>¥5</strong>. I wanted less. The platform said no.",
+  "minimum": "Minimum contribution: CNY <strong>¥5</strong>. I wanted less. The platform said no.",
   "footer": [
     "AN INTERNET BEGGAR PROJECT · 2026",
     "OPEN SOURCE · NO PRESSURE"
-  ]
+  ],
+  "source": "SOURCE CODE",
+  "language": "LANGUAGE"
 }
