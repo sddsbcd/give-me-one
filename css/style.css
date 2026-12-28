@@ -1,0 +1,124 @@
+:root {
+    --bg: #0b0d0c;
+    --text: #f0f3ef;
+    --muted: #858d86;
+    --accent: #a4d6a5;
+    --line: #283129;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(ellipse at 50% 42%, #172019 0%, var(--bg) 65%);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 18px;
+}
+
+main {
+    width: 100%;
+    max-width: 560px;
+    text-align: center;
+}
+
+.topline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.status { color: var(--accent); }
+
+.content { padding: 70px 0 55px; }
+
+h1 {
+    font-size: clamp(38px, 10vw, 64px);
+    letter-spacing: -3px;
+    margin: 0;
+    font-weight: 800;
+}
+
+.subtitle {
+    margin-top: 15px;
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.amount {
+    margin: 65px 0 25px;
+    font-size: clamp(100px, 25vw, 150px);
+    line-height: 1;
+    font-weight: 800;
+    letter-spacing: -9px;
+    color: var(--accent);
+    text-shadow: 0 0 55px #a4d6a51a;
+}
+
+.description {
+    color: #aab1ab;
+    font-size: 15px;
+    line-height: 2;
+}
+
+.support {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    max-width: 280px;
+    margin: 38px auto 0;
+    padding: 17px 24px;
+    background: var(--accent);
+    color: #101710;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border: 1px solid var(--accent);
+    transition: 0.2s ease;
+}
+
+.support:hover {
+    background: transparent;
+    color: var(--accent);
+    transform: translateY(-2px);
+}
+
+.support span { font-size: 18px; }
+
+.minimum {
+    display: inline-block;
+    margin-top: 23px;
+    padding: 9px 14px;
+    border: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.minimum strong { color: var(--text); }
+
+.bottom {
+    padding-top: 25px;
+    border-top: 1px solid var(--line);
+    color: #626b63;
+    font-size: 10px;
+    line-height: 2;
+    letter-spacing: 1.5px;
+}
+
+@media (max-width: 400px) {
+    .content { padding: 55px 0 45px; }
+    .amount { margin-top: 55px; }
+}

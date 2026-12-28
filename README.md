@@ -19,3 +19,17 @@
 给了也别问进度，没有进度。
 
 > 目前进展：碗还没装好。
+
+## 项目结构
+
+```
+give-me-one/
+├── index.html
+├── css/style.css
+├── js/main.js
+├── js/language.js
+├── locales/*.json   # 8 种语言
+├── assets/
+├── README.md
+└── LICENSE
+```
